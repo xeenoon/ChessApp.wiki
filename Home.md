@@ -4,7 +4,7 @@ Download the repository (obviously)
 
 open git
 
-type 'cd ' and then wherever you downloaded it to
+type ```cd ``` and then wherever you downloaded it to
 
 then type ```git checkout a06c34c241ebc9c81ddc11c624cb4022756c652a``` to get the last branch where I KNOW that duckchess parsing works
 
